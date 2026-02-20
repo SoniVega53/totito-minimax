@@ -284,7 +284,7 @@ public class TotitoController {
         if (checkWinner(board, human)) return depth - 10;
         if (isFull(board)) return 0;
 
-        if (depth == 9) return 0;
+        if (depth == 2) return 0;
 
         if (isMaximizing) {
 

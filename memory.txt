@@ -1,9 +1,6 @@
-X OO  X X,1
-X  OX XO ,2
-XOX X  O ,3
-X  OXOX  ,7
+X X O X O,5
+X    XOOX,1
+XO O  X X,4
 X XO  X O,1
-XO OXXXO ,2
-X XO  XO ,8
-XOX   O X,7
-X   X XOO,5
+X O XXOXO,1
+XO OX X  ,2
