@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.layout.Pane?>
+
+
+<Pane prefHeight="50.0" prefWidth="60.0" xmlns="http://javafx.com/javafx/23" xmlns:fx="http://javafx.com/fxml/1">
+   <children>
+      <Pane layoutX="11.0" layoutY="8.0" prefHeight="35.0" prefWidth="38.0" style="-fx-background-radius: 800; -fx-border-style: solid; -fx-border-radius: 800; -fx-border-color: #4A4AE8; -fx-background-color: #242429; -fx-border-width: 3;" />
+   </children>
+</Pane>
